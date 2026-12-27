@@ -27,6 +27,14 @@ def boundaries(alignment):
     return cuts
 
 
+def require_frame_count(path, expected):
+    value=subprocess.check_output(['ffprobe','-v','error','-select_streams','v:0',
+                                   '-show_entries','stream=nb_frames','-of','csv=p=0',str(path)],
+                                  text=True).strip()
+    if value != str(expected):
+        raise ValueError(f'{path.name}: expected {expected} video frames, got {value}')
+
+
 def assemble(source,alignment,folder,sections,output):
     cuts=boundaries(alignment)
     args=[]
@@ -34,6 +42,7 @@ def assemble(source,alignment,folder,sections,output):
     for name,start,end in zip(SHOTS,cuts,cuts[1:]):
         if name in LABELS:
             clip=folder/f'{name}.mp4'
+            require_frame_count(clip,end-start)
             args+=['-i',clip]
             index=len(args)//2-1
             filt=f'trim=end_frame={end-start},setpts=PTS-STARTPTS'
@@ -42,6 +51,7 @@ def assemble(source,alignment,folder,sections,output):
                    f"text='{LABELS[name]}':fontsize={size}:fontcolor=0xc6d3db:"
                    "x=85:y=75:shadowcolor=black:shadowx=1:shadowy=1")
             graph.append(f'[{index}:v]{filt}[{name}]')
+    require_frame_count(sections,cuts[4]-cuts[2])
     args+=['-i',sections,'-i',source]
     index=len(args)//2-1
     for name in ('depth','release'):
@@ -53,6 +63,7 @@ def assemble(source,alignment,folder,sections,output):
     run(*args,'-filter_complex_threads',2,'-filter_complex',';'.join(graph),'-map','[out]',
         '-map',f'{index}:a:0','-r',FPS,'-fps_mode','cfr','-c:v','libx264','-preset','veryfast',
         '-threads','3','-crf','17','-pix_fmt','yuv420p','-c:a','copy','-movflags','+faststart',output)
+    require_frame_count(output,cuts[-1])
 
 
 def clip(name,shot_dir,count,stride):
@@ -67,11 +78,12 @@ def clip(name,shot_dir,count,stride):
     lines.append('option framerate 24')
     sequence.write_text('\n'.join(lines)+'\n')
     # Interpolate camera/shutter/water motion between genuine 3D samples.
-    grade='eq=gamma=1.14:saturation=1.09,' if name!='day' else 'eq=gamma=1.04:saturation=1.04,'
+    grade='eq=gamma=1.14:saturation=1.09,' if name!='day' else 'eq=gamma=1.18:saturation=1.04,'
     run('-f','concat','-safe','0','-i',sequence,'-filter_threads','2','-vf',
         f'hqdn3d=2:1.6:4:3,settb=1/240,setpts=N*{stride*10},'
         'tpad=stop_mode=clone:stop_duration=0.8,'
         'minterpolate=fps=24:mi_mode=mci:mc_mode=aobmc:me_mode=bidir:search_param=10:scd=none,'
+        'tpad=stop_mode=clone:stop_duration=0.8,'
         f'{grade}scale=1920:1080:flags=lanczos,setsar=1,format=yuv420p',
         '-frames:v',count,'-c:v','libx264','-threads','3','-preset','veryfast','-crf',15,
         shot_dir.parent/f'{name}.mp4')
