@@ -82,24 +82,32 @@ def window(t):
     shutter+=r.rect(149,136,317,21,'#674237')+r.rect(149,334,317,17,'#513639')
     shutter+=r.rect(420,265,30,17,'#af8059','#211e29',2,3)+r.circle(441,273,3,'#201e28')
     q+=r.group(shutter,f'translate({-travel} 0)')
-    # Wrist and fingers share the handle transform until the hand releases.
+    # The rail occludes only the shutter. The arm is in front of the interior wall.
+    q+=r.rect(0,0,131,422,'#221c2a')+r.rect(0,60,131,9,'#362634')
+    q+=r.line(134,64,134,434,'#97624e',8)
     rx=433-travel
-    released=r.ease((t-3.1)/.9)
-    hx=rx-65*released
-    hy=275+110*released
+    released=r.ease((t-3.1)/1.04)
+    hx=rx+(167-rx)*released
+    hy=275+359*released
     enter=r.ease(t/.65)
-    hx+=85*(1-enter)
-    hy+=166*(1-enter)
-    q+=r.path(f'M0 519 Q105 480 {hx-39} {hy+19} L{hx-8} {hy+38} Q140 554 0 540 Z',
-              '#46566b','#171d2d',4)
+    hx-=48*(1-enter)
+    hy+=280*(1-enter)
+    # First-person forearm. The elbow is the intersection of two fixed-length segments.
+    sx,sy=177,553
+    wx,wy=hx-30,hy+23
+    dx,dy=wx-sx,wy-sy
+    reach=math.hypot(dx,dy)
+    half=reach/2
+    bend=math.sqrt(max(0,190**2-half**2))
+    ex,ey=sx+(half*dx-bend*dy)/reach,sy+(half*dy+bend*dx)/reach
+    sleeve=f'M{sx} {sy} L{ex} {ey} L{wx} {wy}'
+    q+=r.path(sleeve,'none','#171d2d',61)+r.path(sleeve,'none','#46566b',54)
+    q+=r.path(sleeve,'none','#5a6e82',2)
     q+=r.path(f'M{hx-47} {hy+21} Q{hx-34} {hy-13} {hx-5} {hy-13} Q{hx+15} {hy-17} {hx+12} {hy-4} '
               f'L{hx-8} {hy+7} Q{hx+7} {hy+10} {hx+3} {hy+20} Q{hx-5} {hy+35} {hx-31} {hy+37} Z',
               '#ad7356','#382836',3)
     q+=r.path(f'M{hx-22} {hy+5} L{hx+2} {hy-7} M{hx-19} {hy+16} L{hx+1} {hy+6}',
               'none','#db9970',2)
-    # Cover the track as the shutter passes behind the jamb rather than outside the house.
-    q+=r.rect(0,0,131,422,'#221c2a')+r.rect(0,60,131,9,'#362634')
-    q+=r.line(134,64,134,434,'#97624e',8)
     q+=title(164,117,'DRAMATIZATION',13,'#c7c1af')
     return q
 
