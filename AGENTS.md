@@ -2,6 +2,16 @@
 
 Erstelle eigenständige animierte Erklär- und Storyvideos mit professioneller visueller und akustischer Qualität. Nutze Referenzen als Qualitätsmaßstab und erstelle eigene Figuren, Grafiken, Texte und Sounds. Die Geschichte bestimmt die Laufzeit.
 
+## Verbindlicher Mindeststandard für jede fertige Animation
+
+Der Nutzer hat den achtsekündigen Hochformat-Einstieg **Lake Nyos V4** abgenommen. Nur Ergebnisse auf diesem Niveau oder darüber sind als fertiges Video akzeptabel. Das gilt für die gesamte Laufzeit, auch für Erklärpassagen, Zwischenschnitte und das Ende. Ältere Fassungen bleiben Vergleichsmaterial.
+
+- Referenz ist `nyos-v4-portrait-review.mp4` (SHA-256 `ab26d9f6d50c991da9af92866f0b75f9eb6e8bcf863c4974b39bc6bc123d4065`). [Quellstand und Shotplan](https://github.com/jbm4pw5pyg-commits/videoytproduction/tree/bb3abd724266be870822fecf9abb00bf0824445c/episodes/nyos/short). Die Projektübergabe enthält Kulissen und Sprecheraufnahme. Bei fehlenden Medien die Referenz aus der Übergabe wiederherstellen und die Lücke in der Prüfung benennen.
+- **Schauspiel.** Eigenständige, wiedererkennbare Figuren mit lesbarer Silhouette und klarer Blickrichtung. Augen, Brauen, Mund, Körper und Hände tragen die Handlung. Vorbewegung, Kontakt, Gewichtsverlagerung und Nachschwingen einzeln prüfen. Die entscheidende Bewegung muss auch stumm verständlich bleiben.
+- **Bild und Bewegung.** Detailreiche illustrierte Schauplätze, gestaffelte Tiefe, gerichtetes Licht, Kontrast, passende Schatten und saubere Konturen. Motiv, Requisiten und Umgebung bewegen sich in nachvollziehbarem Zusammenhang. Keine Standbildfolgen mit bloßer Kamerafahrt, statischen Texttafeln oder einfachen Ersatzgrafiken. Erklärungen zeigen Ursache und Wirkung in Bewegung.
+- **Schnitt und Ton.** Einstellungswechsel folgen der Handlung und der Stimme. Wortgenaue, kontrastreiche Untertitel bleiben aus Gesichtern, wichtigen Handgriffen und der Bedienoberfläche heraus. Natürliche freigegebene Stimme, räumliche Atmosphäre und gezielt gesetzte Geräusche getrennt mischen.
+- **Abnahme.** Für Shorts 1080 × 1920, 30 fps, H.264/AAC. Je Einstellung Schlüsselbilder, Übergänge, Bewegung, Kontakt und Ton gegen die Referenz prüfen. Befunde und Korrekturen dokumentieren. Schwächere Einstellungen vor der Endabnahme überarbeiten. Eine bestandene Dateiprüfung allein reicht nicht. Ausstehende Sicht- und Hörprüfungen kenntlich machen.
+
 ## Produktionsablauf
 
 1. **Thema.** Eine Frage mit erkennbarem Aufhänger wählen. Titel und Einstieg müssen dasselbe Versprechen einlösen. Vermutete Klickchancen als redaktionelle Einschätzung behandeln.
@@ -16,7 +26,7 @@ Erstelle eigenständige animierte Erklär- und Storyvideos mit professioneller v
 
 ## Technische Abnahme
 
-- Versionierte Exporte in 1920 × 1080 bei 24 oder 30 fps mit H.264 und AAC.
+- Versionierte Exporte für Shorts in 1080 × 1920 bei 30 fps, für Querformat in 1920 × 1080 bei 24 oder 30 fps mit H.264 und AAC.
 - Vollständigen FFmpeg-Decoderlauf ausführen. Bildanzahl, Laufzeit, Stereo, Lautheit und True Peak prüfen und in der Episoden-QA dokumentieren. Startwerte für den Mix sind −18 bis −14 LUFS integriert und höchstens −1 dBTP.
 - Die vorhandenen Projekttests ausführen und reproduzierbare Renderbefehle dokumentieren.
 - Für kostenpflichtige Sprach- oder Audiogenerierung vorhandene Freigaben prüfen. Zugangsdaten außerhalb des Repositorys verwalten.
