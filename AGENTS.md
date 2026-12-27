@@ -30,3 +30,12 @@ Der Nutzer hat den achtsekündigen Hochformat-Einstieg **Lake Nyos V4** abgenomm
 - Vollständigen FFmpeg-Decoderlauf ausführen. Bildanzahl, Laufzeit, Stereo, Lautheit und True Peak prüfen und in der Episoden-QA dokumentieren. Startwerte für den Mix sind −18 bis −14 LUFS integriert und höchstens −1 dBTP.
 - Die vorhandenen Projekttests ausführen und reproduzierbare Renderbefehle dokumentieren.
 - Für kostenpflichtige Sprach- oder Audiogenerierung vorhandene Freigaben prüfen. Zugangsdaten außerhalb des Repositorys verwalten.
+
+## Verbindliche Korrektur nach Flight Nine V1
+
+Der Nutzer hat Flight Nine V1 wegen unnatürlicher, wechselnder Stimmen, falsch wirkender Triebwerksrichtungen und des isolierten Instrumentenbretts ausdrücklich abgelehnt. Diese Fassung ist für künftige Produktionen als Qualitätsvorlage ungeeignet. Lake Nyos V4 bleibt die abgenommene Untergrenze.
+
+- Für englische Dokumentationen die natürliche, durchgängige ElevenLabs-Stimme George wie bei Lake Nyos bevorzugen. Vor dem Schnitt die vollständige Aufnahme und danach den Export anhören. Keine ungewollten Sprecherwechsel, künstlichen Ersatzstimmen oder unverständlichen Effekte abnehmen. Bei fehlender Freigabe für benötigte Credits die Sprachfassung offenlassen und nachfragen.
+- Räumliche Zusammenhänge vor dem Detailrender prüfen. Bei Fahrzeugen Front, Heck, Anbauten und Bewegungsrichtung aus mehreren Blickwinkeln gegenprüfen. Beim Flugzeug müssen alle Einlässe zum Bug zeigen, Auslässe zum Heck, Pylone an der Tragfläche sitzen und Strömung sowie Rollbewegung zum Flugweg passen. Kabinenblick, Außenansicht und technische Schnitte einzeln kontrollieren.
+- Technische Anzeigen in eine glaubwürdige, zeitlich passende Umgebung einbetten. Ein Cockpit braucht Windschutzscheiben, Sicht nach draußen, Bedienelemente, räumliche Tiefe und nachvollziehbare Interaktion. Eine frei stehende rechteckige Tafel mit vier Triebwerksanzeigen ersetzt keine Cockpitszene.
+- Für jede Einstellung den räumlichen Zusammenhang, die Bewegung und die Tonwirkung prüfen. Problemstellen dokumentieren und überarbeiten. Ein bestandener Decoderlauf oder eine hohe Testzahl belegt keine gestalterische Abnahme.
