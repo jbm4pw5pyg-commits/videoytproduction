@@ -421,7 +421,7 @@ def main():
         preset=((-99,-42,33),(-88,-50,29),(-34,-22,5),38)
     else:
         pipe()
-        preset=((-36,-39,9.3),(-31,-34,8.0),(-16,-6,3),45)
+        preset=((-11,-24,6.1),(-10,-19,5.2),(-19,-8,2.7),43)
     camera(*preset,a.frames)
     s.frame_set(a.still or 1)
     if a.blend:
