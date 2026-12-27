@@ -144,7 +144,7 @@ def hand(t,grip,light):
 def segment(x,y,X,Y):
     return degrees(atan2(Y-y,X-x))
 
-def neararm(t,sx,sy,hx,hy,g,light):
+def neararm(t,sx,sy,hx,hy,g,light,angle=None):
     wx,wy=hx-28,hy+10
     ex,ey=elbow((sx,sy),(wx,wy))
     upper=segment(sx,sy,ex,ey)
@@ -164,7 +164,10 @@ def neararm(t,sx,sy,hx,hy,g,light):
     for i in range(-1,2):sleeve+=T(F('M-9 0 L0 -10 L9 0 L0 10Z',cream)+B(0,0,3.3,'#e34928'),80+i,24*i)
     sleeve+=I('M53 -29 l-11 12 M55 -27 l-1 20','#ba4226',3)
     z+=T(sleeve,sx,sy,upper)
-    z+=T(hand(t,g,light),hx,hy,at(t,(0,-19),(.31,-14),(.48,0),(1.95,0),(2.32,-15)))
+    if angle is None:
+        z+=T(hand(t,g,light),hx,hy,at(t,(0,-19),(.31,-14),(.48,0),(1.95,0),(2.32,-15)))
+    else:
+        z+=T(T(hand(t,g,light),28,-10),wx,wy,angle)
     for i in range(2):
         bracelet=P('M-5 -18 Q1 -25 6 -19 Q-3 -1 5 18 Q2 24 -5 19 Q-14 -1 -5 -18Z',gold if i else '#2bbeb3',ink,3)
         z+=T(bracelet,ex+(wx-ex)*(.86+.076*i),ey+(wy-ey)*(.86+.076*i),lower)
