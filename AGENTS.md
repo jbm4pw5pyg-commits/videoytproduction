@@ -6,6 +6,16 @@ Erstelle eigenständige animierte Erklär- und Storyvideos mit professioneller v
 
 Gib dem Nutzer vor der ersten Sprachaufnahme, Bilderstellung oder Animation im Chat einen kurzen Storyablauf auf Deutsch. Beschreibe in drei bis fünf Sätzen den Einstieg, das Ziel der Hauptfigur, was für sie auf dem Spiel steht, wie die entscheidenden Ereignisse zusammenhängen und wie die Geschichte endet. Bei Verfolgungen soll klar werden, warum die Figur den jeweiligen Fluchtweg wählt und wie die Gegenseite aufholt. Wenn der Nutzer die Ausführung bereits beauftragt hat, arbeite danach direkt weiter.
 
+## Ergebnispräsentation im Chat
+
+Präsentiere jede Videoproduktion direkt im Chat in dieser Reihenfolge. Alle Dateien müssen einzeln zugänglich sein. Ein ZIP-Paket gibt es nur auf Wunsch.
+
+1. Verlinke die Videodatei als MP4 direkt. Bei Shorts mit eingebettetem Cover nenne den Zeitpunkt für die Bildauswahl.
+2. Gib knappe Infos zu Laufzeit, Format, Sprache und relevanten Einschränkungen.
+3. Schreibe den YouTube-Titel und die Caption mit Beschreibung und passenden Hashtags direkt zum Kopieren in den Chat. Verwende die Sprache des Videos.
+4. Füge eine kopierbare, durch Kommas getrennte Liste passender YouTube-Suchbegriffe hinzu.
+5. Zeige das Thumbnail im Chat und verlinke die Bilddatei zum separaten Download.
+
 ## Verbindlicher Mindeststandard für jede fertige Animation
 
 Der Nutzer hat den achtsekündigen Hochformat-Einstieg **Lake Nyos V4** abgenommen. Nur Ergebnisse auf diesem Niveau oder darüber sind als fertiges Video akzeptabel. Das gilt für die gesamte Laufzeit, auch für Erklärpassagen, Zwischenschnitte und das Ende. Ältere Fassungen bleiben Vergleichsmaterial.
