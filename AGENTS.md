@@ -2,6 +2,10 @@
 
 Erstelle eigenständige animierte Erklär- und Storyvideos mit professioneller visueller und akustischer Qualität. Nutze Referenzen als Qualitätsmaßstab und erstelle eigene Figuren, Grafiken, Texte und Sounds. Die Geschichte bestimmt die Laufzeit.
 
+## Kurzer Storyablauf zu Beginn jeder Videoproduktion
+
+Gib dem Nutzer vor der ersten Sprachaufnahme, Bilderstellung oder Animation im Chat einen kurzen Storyablauf auf Deutsch. Beschreibe in drei bis fünf Sätzen den Einstieg, das Ziel der Hauptfigur, was für sie auf dem Spiel steht, wie die entscheidenden Ereignisse zusammenhängen und wie die Geschichte endet. Bei Verfolgungen soll klar werden, warum die Figur den jeweiligen Fluchtweg wählt und wie die Gegenseite aufholt. Wenn der Nutzer die Ausführung bereits beauftragt hat, arbeite danach direkt weiter.
+
 ## Verbindlicher Mindeststandard für jede fertige Animation
 
 Der Nutzer hat den achtsekündigen Hochformat-Einstieg **Lake Nyos V4** abgenommen. Nur Ergebnisse auf diesem Niveau oder darüber sind als fertiges Video akzeptabel. Das gilt für die gesamte Laufzeit, auch für Erklärpassagen, Zwischenschnitte und das Ende. Ältere Fassungen bleiben Vergleichsmaterial.
