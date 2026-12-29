@@ -2,6 +2,16 @@
 
 Erstelle eigenständige animierte Erklär- und Storyvideos mit professioneller visueller und akustischer Qualität. Nutze Referenzen als Qualitätsmaßstab und erstelle eigene Figuren, Grafiken, Texte und Sounds.
 
+## Kurzauftrag „erstelle Paket“
+
+Der Auftrag gilt unabhängig von Groß- und Kleinschreibung. Erstelle ein neues YouTube-Video in 16:9 mit mindestens sieben Minuten und ein eigenständiges Short in 9:16 mit 60 bis 120 Sekunden über dieselbe belegte wahre Geschichte. Falls kein Thema vorgegeben ist, recherchiere einen neuen Fall und prüfe frühere Folgen auf Wiederholungen. Zeige zu Beginn den kurzen deutschen Storyablauf und arbeite direkt weiter. Plane den englischen George-Kommentar, Handlung und Inszenierung für beide Laufzeiten. Das Short braucht einen eigenen Einstieg, eine verständliche Auflösung und eine eigene vertikale Bildkomposition. Gib beide MP4-Dateien mit jeweils eigenen Angaben, Titel, Caption, Suchbegriffen und Thumbnail direkt im Chat aus. Der Kurzauftrag allein löst keinen Upload aus und ändert keinen Zeitplan.
+
+## YouTube-Referenzen ohne Bildschirmaufnahme
+
+Bei einer gewünschten Video- oder Kanalanalyse genügt ein öffentlicher Link, Kanalname oder @Handle. Nutze den [getesteten Ablauf mit vidIQ](docs/youtube-referenzen.md) und verwende vorhandene Befunde zur selben Video-ID für die Produktion wieder. Die Beispiele dort betreffen Maresh Motion und ends. Prüfe vor weiteren Abrufen Kosten und verfügbares Guthaben. Keine Zukäufe. Keine laufenden Abrufe ohne Auftrag.
+
+Wähle passende Uploads über die Kanalliste. Für Shorts nutze `vidiq_watch_shortform_content`, für Langvideos `vidiq_video_watch` und für beide die Ergebnisabfrage `vidiq_job_poll`. Prüfe Einstiege, Spannungsbogen, Figurenanteil, Kontaktbewegungen, Kulisse, Kamera, Schnitte, Untertitel und Ton anhand konkreter Zeitstellen. Nenne die tatsächliche Prüfgrundlage und kennzeichne ungefähre Zeitmarken. Stelle einen Szenenbericht, ein Transkript oder ein Thumbnail nie als direkte Einzelbild- oder Hörprüfung dar. Leite drei umsetzbare Regieentscheidungen für eigene Inhalte ab. Keine fremden Figuren, Szenen, Musik oder Texte kopieren.
+
 ## Laufzeiten für neue Videos und Überarbeitungen
 
 - Reguläre YouTube-Videos im Querformat dauern mindestens 7 Minuten (420 Sekunden). YouTube Shorts im Hochformat dauern 1 bis 2 Minuten (60 bis 120 Sekunden einschließlich Cover).
