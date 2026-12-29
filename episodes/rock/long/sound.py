@@ -9,13 +9,13 @@ def read(n):
     sr,x=wavfile.read(n)
     assert sr==R
     return (x/np.float32(32768)).reshape(len(x),-1)
-def cue(name,short):
+def cue(name,short,local_voice=None):
     count=round(R*duration(1)) if short else N*1600
     m=np.zeros((count,2),'f')
     voice=np.zeros(count,'f')
     acts=read("Alcatraz-effects.wav")
     room=read("Alcatraz-roomtone.wav")
-    speech=read("Alcatraz-voice.wav")
+    speech=read("Alcatraz-voice.wav") if local_voice is None else None
     beds=[(round(ss*R/1600),round((b-a)*30),'narration',round((a+.15)*30)) for ss,a,b in edit(1)] if short else list(plan())
     mx.N=count
     mx.air=np.zeros_like(m);mx.actions=np.zeros_like(m);mx.rng=np.random.default_rng(20261230)
@@ -24,8 +24,8 @@ def cue(name,short):
         if kind=='narration':
             piece=slice(data*1600,(data+n)*1600)
             a=acts[piece]+room[piece]
-            v=speech[piece,0]
-            m[d:e]+=a;voice[d:e]=v
+            m[d:e]+=a
+            if speech is not None:voice[d:e]=speech[piece,0]
             for b in (m,voice):
                 b[d:d+1488].T[:]*=np.linspace(0,1,1488)
                 b[e-1488:e].T[:]*=np.linspace(1,0,1488)
@@ -58,9 +58,15 @@ def cue(name,short):
                 knock(t+2.66,.08,.23,155,True)
     m+=mx.actions+mx.air
     del mx.actions,mx.air
+    if local_voice is not None:
+        if local_voice.shape!=(count,):raise ValueError("Narration must match the complete edit")
+        voice=local_voice
+        m*=.84
     m+=voice[:,None]
     env=uniform_filter1d(maximum_filter1d(abs(voice),size=17824),13025)
     duck=np.clip(.99-.73*(1-np.exp(-env*7)),.25,1)
+    if local_voice is not None:
+        duck=uniform_filter1d(.23+.21*np.exp(-env*10),size=21000)
     if short:
         sc=read('score.wav')[R*19:R*19+count]
     else:
@@ -78,7 +84,7 @@ def cue(name,short):
     if short:g*=1.24
     sc*=(g*duck)[:,None]
     m+=sc
-    m*=1.65 if not short else 1.53
+    m*=1.16 if local_voice is not None else (1.65 if not short else 1.53)
     peak=maximum_filter1d(np.max(abs(m),axis=1),2400)
     m*=uniform_filter1d(np.minimum(.733/np.maximum(peak,.0001),1),1060)[:,None]
     m[-9903:]*=np.linspace(1,0,9903)[:,None]
