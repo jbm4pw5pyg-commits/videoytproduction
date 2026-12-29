@@ -1,0 +1,15 @@
+.venv*/
+.*.wav
+.takes/
+.models/
+models/
+library/
+*.log
+*.zip
+*.mp3
+*.wav
+__pycache__/
+.local*/
+.ui*/
+*.png
+.build*/

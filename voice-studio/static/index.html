@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="de"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tonspur · Sprachstudio</title><link rel="icon" href="/mark.svg"><link rel="stylesheet" href="/studio.css"><script defer src="/studio.js"></script>
+</head><body>
+<header><div class="frame bar"><div class="brand"><img src="/mark.svg" alt="">Tonspur</div>
+<nav><button class="nav current" id="home"><i data-i="mic"></i>Studio</button><button class="nav" id="archive"><i data-i="folder"></i>Mediathek <b id="badge">0</b></button></nav>
+<div class="status"><span id="engine"><em></em><span id="mode">Kokoro · Lokal</span></span><button class="ico" id="help" aria-label="Hilfe" title="Hilfe"><i data-i="help"></i></button></div></div></header>
+<main class="frame">
+<section id="studio">
+<div class="heading"><h1>Text zu Sprache</h1><button id="new" class="outline"><i data-i="plus"></i>Neues Skript</button></div>
+<div class="columns">
+<section class="panel paper">
+<div class="row"><label for="script" class="label"><i data-i="text"></i>Skript</label>
+<div class="file"><input hidden type="file" id="upload" accept=".txt,.srt,.md,text/plain"><button id="import" class="sub"><i data-i="up"></i>Importieren</button></div></div>
+<div class="editor"><input id="title" maxlength="85" aria-label="Titel der Aufnahme" placeholder="Ohne Titel">
+<textarea id="script" spellcheck="false" lang="en" aria-label="Englischer Sprechertext" placeholder="Schreibe hier deinen englischen Sprechertext oder füge ein Skript ein …"></textarea></div>
+<div class="row stats"><span id="count"></span><span id="eta"></span></div>
+<div class="footer"><div class="saved"><i data-i="check"></i><span id="save">Entwurf gespeichert</span></div><button id="generate" class="cta"><i data-i="wave"></i><span>Sprache erzeugen</span></button></div>
+</section>
+<aside class="panel controls">
+<div class="row"><div class="label"><i data-i="sliders"></i>Stimme</div><button class="sub" id="pick">Wechseln<i data-i="chev"></i></button></div>
+<div class="portrait" id="portrait"><canvas id="art"></canvas><div class="cardbody">
+<div><small id="country">EN · UK</small><h2 id="name">Atlas</h2><p id="tone"></p></div>
+<button class="round audition" id="sample" title="Stimmprobe abspielen" aria-label="Stimmprobe abspielen"><i data-i="play"></i></button></div></div>
+<div class="tune">
+<div class="row"><label for="speed">Sprechtempo</label><output for="speed" id="speedOut"></output></div>
+<input type="range" min="0.8" max="1.35" value="1" step=".01" id="speed">
+<div class="row"><label for="pause">Absatzpause</label><output for="pause" id="pauseOut"></output></div>
+<input type="range" min="0.1" max="1.5" step=".05" value=".4" id="pause">
+</div>
+<div class="row meta"><span>Modell</span><strong>Kokoro 82M</strong><button class="ico" id="reset" title="Regler zurücksetzen" aria-label="Regler zurücksetzen"><i data-i="reset"></i></button></div>
+</aside>
+</div></section>
+<section id="library" hidden><div class="heading"><h1>Mediathek</h1><button class="outline" id="back"><i data-i="mic"></i>Zum Studio</button></div><div class="panel" id="jobs"></div></section>
+<div class="panel player" id="player"><audio id="audio" preload="auto"></audio>
+<button class="round mainplay" id="play" aria-label="Abspielen"><i data-i="play"></i></button>
+<div class="track"><strong id="trackname">Stimmprobe</strong><span id="tracksub">Atlas</span></div>
+<span id="pos" class="time">0:00</span><div class="wavebox"><canvas id="waveform" role="slider" aria-label="Wiedergabeposition" aria-valuemin="0" aria-valuemax="100" tabindex="0"></canvas></div><span class="time" id="full">0:00</span>
+<button class="ico" id="mute" aria-label="Stummschalten"><i data-i="volume"></i></button><button class="outline" id="export"><i data-i="down"></i>Export</button></div>
+<div id="progress" class="panel" hidden><div class="row"><strong id="progresslabel"></strong><button class="sub" id="cancel">Abbrechen</button></div><progress id="pct" max="100"></progress></div>
+<div id="note" role="status" hidden></div></main>
+<dialog id="modal"><div class="row"><h3 id="dialogTitle"></h3><button class="ico" id="close" aria-label="Schließen"><i data-i="x"></i></button></div><div id="body"></div></dialog>
+</body></html>

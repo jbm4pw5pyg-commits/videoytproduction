@@ -2,6 +2,11 @@
 
 Erstelle eigenständige animierte Erklär- und Storyvideos mit professioneller visueller und akustischer Qualität. Nutze Referenzen als Qualitätsmaßstab und erstelle eigene Figuren, Grafiken, Texte und Sounds.
 
+## Durchgängige Sprachausgabe und Tonspur
+
+- Ein erzähltes Video braucht die vollständige Sprecheraufnahme. Text, Archivbilder und Musik ersetzen keine fehlenden Sprecherpassagen. Plane kurze bewusste Pausen und dokumentiere die Abdeckung anhand des fertigen Skripts. Kontrolliere den Anfang, alle Übergänge, Eigennamen und das Ende im exportierten Ton. Unvollständig vertonte Videos bleiben Arbeitsfassungen.
+- Für lokale englische Aufnahmen ohne ElevenLabs-Credits steht [Tonspur](voice-studio/README.md) mit Kokoro bereit. Bei einer ausdrücklich gewünschten lokalen Fassung kann ein durchgängiges Profil wie Atlas verwendet werden. Es ist eine eigene Stimme. Keine fremden Aufnahmen zum Nachbauen von Stimmen verwenden. Die gewählte Stimme nennen und einen Hörvergleich ermöglichen. Für die automatisierte Veröffentlichung gelten weiterhin die jeweiligen Stimmvorgaben des Auftrags.
+
 ## Kurzauftrag „erstelle Paket“
 
 Der Auftrag gilt unabhängig von Groß- und Kleinschreibung. Erstelle ein neues YouTube-Video in 16:9 mit mindestens sieben Minuten und ein eigenständiges Short in 9:16 mit 60 bis 120 Sekunden über dieselbe belegte wahre Geschichte. Falls kein Thema vorgegeben ist, recherchiere einen neuen Fall und prüfe frühere Folgen auf Wiederholungen. Zeige zu Beginn den kurzen deutschen Storyablauf und arbeite direkt weiter. Plane den englischen George-Kommentar, Handlung und Inszenierung für beide Laufzeiten. Das Short braucht einen eigenen Einstieg, eine verständliche Auflösung und eine eigene vertikale Bildkomposition. Gib beide MP4-Dateien mit jeweils eigenen Angaben, Titel, Caption, Suchbegriffen und Thumbnail direkt im Chat aus. Der Kurzauftrag allein löst keinen Upload aus und ändert keinen Zeitplan.
