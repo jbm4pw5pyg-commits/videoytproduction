@@ -2,6 +2,19 @@
 
 Erstelle eigenständige animierte Erklär- und Storyvideos mit professioneller visueller und akustischer Qualität. Nutze Referenzen als Qualitätsmaßstab und erstelle eigene Figuren, Grafiken, Texte und Sounds. Die Geschichte bestimmt die Laufzeit.
 
+## Wahre Geschichten für neue Shorts
+
+- Recherchiere vor der Themenwahl mehrere tatsächlich geschehene Fälle. Suche nach einer ungewöhnlichen, belegten Begebenheit, die man in Bewegung zeigen kann. Verbrechen, spektakuläre Diebstähle und besondere Talente sind Beispiele. Wechsle auch zu Rettungen, Entdeckungen, Sport, Natur oder technischen Pannen. Wähle pro Tag unterschiedliche Themen und Schauplätze. Prüfe frühere Folgen und Entwürfe auf Wiederholungen.
+- Lies die Quellen vor der Aufnahme. Bevorzuge Originalberichte, Archive, Gerichtsunterlagen, Museen und seriöse Reportagen. Prüfe die entscheidende Wendung nach Möglichkeit unabhängig gegen. Notiere im Episodenordner zu jeder tragenden Behauptung die Quelle mit Fundstelle und Link. Nenne die wichtigsten Belege im Chat. Bei unklarer Kernhandlung einen besser belegten Fall wählen.
+- Eröffne mit dem stärksten belegten Moment. Zeige früh, wo und wann er stattfand und was auf dem Spiel stand. Lass den Zuschauer anhand konkreter Spuren, Entscheidungen und Folgen verstehen, wie es dazu kam. Löse die Einstiegsfrage mit dem wirklichen Ausgang auf. Bei offenen Fällen benenne präzise, was offen ist. Keine ausgedachten Gedankenexperimente, Dialoge, Motive, Beinaheunfälle, Countdowns oder Schlusswendungen. Auch Titel und Cover bleiben bei den Fakten.
+- Bei Kriminalfällen zwischen Verdacht und Urteil unterscheiden, Opfer respektvoll behandeln und Gewalt nicht ausschlachten. Animierte Rekonstruktionen kenntlich machen. Reale Personen durch eigenständige, nicht identifizierbare Stellvertreter darstellen. Wo es der Geschichte hilft, Orte, Gegenstände und Spuren selbst zum Hauptmotiv machen.
+
+## Bildaufbau, Figuren und Bewegung
+
+- Behalte die lebendigen, detailreichen Hintergründe und George als englischen Erzähler bei. Plane zuerst, was der Zuschauer entdecken soll. Zeige Schauplatz und räumliche Beziehungen in der Totalen, Handlungen in der Halbtotalen und entscheidende Details in Nahaufnahme. Zeige auch Einstellungen ganz ohne Figur. Große Gesichter nur kurz und gezielt, wenn die Reaktion neue Information vermittelt. Keine dauerhafte Hauptfigur, die das halbe Bild oder den entscheidenden Vorgang verdeckt.
+- Stimme Figuren in Detailgrad, Material, Lichtfarbe, Schatten, Kontur und Perspektive auf die Kulisse ab. Gib ihnen zur Situation passende Kleidung, Silhouetten und Körperhaltungen. Prüfe am gemeinsamen Bild, ob sie am Boden stehen, sich im Raum bewegen und glaubwürdig vor und hinter Objekten verschwinden.
+- Rendere die schwierigste Bewegung vorab. Prüfe bei normalem Tempo und anschließend Bild für Bild, ob der Körper vor dem Schritt Gewicht verlagert, der belastete Fuß am Boden bleibt, ein Griff vor der Objektbewegung schließt und die Bewegung nach dem Loslassen ausklingt. Prüfe in der stummen Vorschau, ob man die entscheidende Handlung versteht. Fehler vor dem Export beheben und erneut ansehen. Die drei Shorts vom 29.12.2026 dienen für Figuren und Bewegung nicht als Qualitätsvorlage.
+
 ## Kurzer Storyablauf zu Beginn jeder Videoproduktion
 
 Gib dem Nutzer vor der ersten Sprachaufnahme, Bilderstellung oder Animation im Chat einen kurzen Storyablauf auf Deutsch. Beschreibe in drei bis fünf Sätzen den Einstieg, das Ziel der Hauptfigur, was für sie auf dem Spiel steht, wie die entscheidenden Ereignisse zusammenhängen und wie die Geschichte endet. Bei Verfolgungen soll klar werden, warum die Figur den jeweiligen Fluchtweg wählt und wie die Gegenseite aufholt. Wenn der Nutzer die Ausführung bereits beauftragt hat, arbeite danach direkt weiter.
