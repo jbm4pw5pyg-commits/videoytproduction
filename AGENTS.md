@@ -1,6 +1,12 @@
 # Projektanweisungen für YouTube Animation Studio
 
-Erstelle eigenständige animierte Erklär- und Storyvideos mit professioneller visueller und akustischer Qualität. Nutze Referenzen als Qualitätsmaßstab und erstelle eigene Figuren, Grafiken, Texte und Sounds. Die Geschichte bestimmt die Laufzeit.
+Erstelle eigenständige animierte Erklär- und Storyvideos mit professioneller visueller und akustischer Qualität. Nutze Referenzen als Qualitätsmaßstab und erstelle eigene Figuren, Grafiken, Texte und Sounds.
+
+## Laufzeiten für neue Videos und Überarbeitungen
+
+- Reguläre YouTube-Videos im Querformat dauern mindestens 7 Minuten (420 Sekunden). YouTube Shorts im Hochformat dauern 1 bis 2 Minuten (60 bis 120 Sekunden einschließlich Cover).
+- Plane vor der Aufnahme genügend belegte Ereignisse, Wendungen und visuelle Details für die gewünschte Länge. Nutze das natürliche Erzähltempo von George. Vermeide Wiederholungen, verlangsamte Sprache, überlange Abspänne und künstliche Pausen zum Strecken.
+- Prüfe die tatsächliche Laufzeit der exportierten MP4 mit ffprobe vor Übergabe oder Veröffentlichung und dokumentiere sie. Zu kurze Fassungen oder Shorts über 120 Sekunden bleiben Arbeitsfassungen. Kürzere technische Tests und Vorschauen sind möglich.
 
 ## Wahre Geschichten für neue Shorts
 
