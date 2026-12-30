@@ -1,0 +1,42 @@
+{
+  "programs": [],
+  "stream_groups": [],
+  "streams": [
+    {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30/1",
+      "duration": "69.300000",
+      "nb_frames": "2079"
+    },
+    {
+      "codec_name": "aac",
+      "codec_type": "audio",
+      "sample_rate": "48000",
+      "channels": 2,
+      "r_frame_rate": "0/0",
+      "duration": "69.300000",
+      "nb_frames": "3250"
+    }
+  ],
+  "format": {
+    "duration": "69.300000",
+    "size": "28324629"
+  },
+  "spoken_words": 189,
+  "cues": 72,
+  "cover_s": 68.5,
+  "sha256": "dcf043ff75ee7032d610aff2611151ea613ce0871ac4c40ed3a0b2946c658b0f",
+  "mix": {
+    "input_i": "-16.04",
+    "input_tp": "-1.82",
+    "input_lra": "1.60",
+    "input_thresh": "-26.46"
+  },
+  "min_mean": 16.859,
+  "longest_near_static_frames": 26,
+  "full_decode": true
+}

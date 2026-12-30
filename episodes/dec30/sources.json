@@ -1,0 +1,59 @@
+{
+  "beats": {
+    "DART": [
+      "approach",
+      "approach jpl",
+      "dart approach",
+      "approach",
+      "approach",
+      "jpl",
+      "jpl",
+      "jpl dart",
+      "dart",
+      "dart nature",
+      "nature jpl"
+    ],
+    "Endurance": [
+      "bbc endur",
+      "endur bbc",
+      "bbc endur shipwiki",
+      "endur",
+      "endur",
+      "endur",
+      "endur",
+      "endur",
+      "bbc endur",
+      "endur bbc",
+      "bbc endur",
+      "bbc endur",
+      "bbc shipwiki endur"
+    ],
+    "Gardner": [
+      "fbi podcast",
+      "podcast",
+      "fbi podcast",
+      "podcast",
+      "podcast",
+      "podcast fbi",
+      "podcast fbi",
+      "podcast fbi",
+      "fbi",
+      "podcast",
+      "fbi podcast",
+      "podcast",
+      "podcast"
+    ]
+  },
+  "urls": {
+    "approach": "https://www.nasa.gov/news-release/nasas-dart-mission-hits-asteroid-in-first-ever-planetary-defense-test/",
+    "bbc": "https://www.bbc.com/news/science-environment-60662541",
+    "dart": "https://www.nasa.gov/news-release/nasa-confirms-dart-mission-impact-changed-asteroids-motion-in-space/",
+    "endur": "https://endurance22.org/endurance-is-found",
+    "fbi": "https://www.fbi.gov/history/cases-and-criminals/isabella-stewart-gardner-museum-heist",
+    "jpl": "https://www.jpl.nasa.gov/news/nasa-study-asteroids-orbit-shape-changed-after-dart-impact/",
+    "nasa5": "https://science.nasa.gov/missions/voyager-program/voyager-1/voyager-1-returning-science-data-from-all-four-instruments/",
+    "nature": "https://www.nature.com/articles/s41586-023-05805-2",
+    "podcast": "https://www.fbi.gov/news/podcasts/inside-the-fbi-podcast-the-isabella-stewart-gardner-museum-heist",
+    "shipwiki": "https://en.wikipedia.org/wiki/Endurance_(1912_ship)"
+  }
+}

@@ -1,0 +1,15 @@
+__pycache__/
+.*.jpg
+.*.mp3
+.*.mp4
+.*.png
+.*.wav
+.*.m4a
+*.so
+*.log
+*.wav
+*.mp3
+take.json
+research/
+art/p[0-9]*.png
+!art/plates.png

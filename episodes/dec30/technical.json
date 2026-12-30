@@ -1,0 +1,68 @@
+{
+  "Gardner": {
+    "video": {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30/1",
+      "duration": "5.600000",
+      "nb_frames": "168"
+    },
+    "media_sha256": "8650cf3020b2f83284d34941976f381e4a687be1b04dbba7036142943051ea8a",
+    "cover_sha256": "93531873fef8cc69a87c6d8b878cbfb894e2d6113d93b87faac0ab82b5adfa40",
+    "realtime_decode_seconds": 5.29,
+    "successive_frame_mad_min": 0.0026,
+    "frame_checks": [
+      19,
+      48
+    ],
+    "status": "silent motion study only",
+    "eligible_for_publication": false
+  },
+  "DART": {
+    "video": {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30/1",
+      "duration": "5.600000",
+      "nb_frames": "168"
+    },
+    "media_sha256": "97077e93d24c3b24e67798590b11b482c9f539b2aba238aadca5fc1ad23226e0",
+    "cover_sha256": "360f84eb1dce603dedc4ab660da486f0073af5cf9ad3c5cdf19940d3502eac10",
+    "realtime_decode_seconds": 5.18,
+    "successive_frame_mad_min": 0.1948,
+    "frame_checks": [
+      88,
+      117
+    ],
+    "status": "silent motion study only",
+    "eligible_for_publication": false
+  },
+  "Endurance": {
+    "video": {
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30/1",
+      "duration": "5.600000",
+      "nb_frames": "168"
+    },
+    "media_sha256": "197edfab93361572bf9c5958c7c276d12f83717b8aed6408ad7227a9b67c3f36",
+    "cover_sha256": "3d723e5ef731f77d2d9e515fadbca1a20122fcd8bb5db622d071f7c80f90f31d",
+    "realtime_decode_seconds": 5.15,
+    "successive_frame_mad_min": 0.0497,
+    "frame_checks": [
+      50,
+      79
+    ],
+    "status": "silent motion study only",
+    "eligible_for_publication": false
+  }
+}

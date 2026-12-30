@@ -1,0 +1,123 @@
+[
+  {
+    "name": "Gardner",
+    "slug": "gardner",
+    "title": "Why This Museum Put Its Empty Frames Back",
+    "caption": "Two men rang a night bell in Boston. Eighty-one minutes later, 13 works of art were gone. Four years later, the museum made a decision visitors still ask about. An animated reconstruction based on the FBI case file and an interview with museum security director Anthony Amore. #ArtHeist #TrueCrime #Shorts",
+    "keywords": "Gardner Museum heist, Boston art theft, Isabella Stewart Gardner Museum, stolen Rembrandt, empty frames, unsolved art crime",
+    "sources": [
+      [
+        "FBI",
+        "fbi",
+        "“On March 18, 1990” through “The museum decided” cover the date and city, alleged disturbance, entry, guards, duration, 13 objects, Vermeer and the 1994 decision."
+      ],
+      [
+        "FBI interview with lead investigator Geoff Kelly and museum security director Anthony Amore",
+        "podcast",
+        "Kelly’s first two replies describe the second guard arriving in under a minute, restraint in the basement, and the second floor. Amore identifies the only Rembrandt seascape and explicitly rejects the will story in the passages beginning “When people enter” and “We purposely leave”. The two accounts share a publisher. The interview supplies first-person testimony from the museum."
+      ]
+    ],
+    "shots": [
+      "Start on the red wall inside the gilded frame. Follow the light across the empty centre. A quiet room, then the first chime.",
+      "Match cut to the brass bell. Track the fingertip to contact. Short brass click, release, room resonance.",
+      "Cut between the Boston facade and the night desk. Uniforms appear behind glass. No identifiable people.",
+      "Overhead reconstruction of the two positions at the desk. Two sets of steps, no invented dialogue.",
+      "The second marker reaches the first. A caption at the desk identifies the robbery. No weapons or reenacted dialogue.",
+      "Cut to the basement. Show tape and cuffs as separate evidence illustrations. Avoid staged violence or invented details.",
+      "Eighty-one minutes on a time scale. Walk the camera up the museum stairs. Do not imply an exact route between galleries.",
+      "Fill the counter with thirteen numbered boxes. Cut to labels for the Vermeer and Rembrandt works.",
+      "Match the outline of a work to an empty ornate frame.",
+      "Show the will question as a question and identify the museum account. No invented document text.",
+      "Reveal the 1994 decision in the empty frame. Return light to the red wall.",
+      "Move closer to the spaces on the gallery wall, narrowing the moving light to one empty frame.",
+      "Return to the exact opening composition. Empty centre, no invented recovery. End on the cover."
+    ],
+    "script": "Why would a museum hang an empty frame back on the wall, four years after a robbery?\n\nIt started with a doorbell.\n\nBoston. March eighteenth, nineteen ninety. Two men in police uniforms told a night guard at the Isabella Stewart Gardner Museum they were responding to a disturbance.\n\nHe let them in. Then they asked him to call his partner down.\n\nLess than a minute later, both guards were standing in the same place. That's when the men announced the robbery.\n\nThey took the guards to the basement and restrained them with handcuffs and duct tape.\n\nFor eighty-one minutes, the thieves had the run of the museum. Most of what they took came from upstairs.\n\nThey walked away with thirteen works, including a Vermeer and the only seascape Rembrandt ever painted.\n\nNow, back to that frame.\n\nPeople thought the museum had to leave it there because of the founder's will. But the museum's security director explained what really happened.\n\nIn nineteen ninety-four, the museum deliberately put the empty frames back up.\n\nEach one marks a spot reserved for exactly one painting.\n\nThe one they're still hoping to get back.",
+    "words": 189
+  },
+  {
+    "name": "DART",
+    "slug": "dart",
+    "title": "NASA Crashed Its Camera. How Did It Know the Asteroid Moved?",
+    "caption": "After DART hit Dimorphos, astronomers timed tiny dips in reflected sunlight. What they found was much bigger than the minimum change NASA needed. Neither asteroid posed a threat to Earth. Animated reconstruction. #NASA #DART #Space #Shorts",
+    "keywords": "DART mission, Dimorphos, Didymos, asteroid deflection, NASA planetary defense, orbital period, light curve, space science",
+    "sources": [
+      [
+        "NASA mission and approach",
+        "approach",
+        "Opening, paragraphs about the 160 metre moonlet and SMART Nav, and final DRACO images. Ten months, deliberate impact, autonomous targeting, no threat, about 14,000 mph."
+      ],
+      [
+        "NASA initial result",
+        "dart",
+        "Paragraphs beginning “Prior to”, “Before its encounter” and “Focus now” establish 26 September 2022, baseline, 73-second success threshold and recoil. The first 32-minute figure was preliminary."
+      ],
+      [
+        "Thomas et al., Nature",
+        "nature",
+        "Abstract. Two independent methods agreed on a reduction of 33.0 ± 1.0 minutes, and the result suggests momentum enhancement by ejecta."
+      ],
+      [
+        "JPL refined measurements",
+        "jpl",
+        "“Dimorphos Damage Report” explains the light-curve dips. “Orbital Evolution” gives 32 min 42 s immediately and 33 min 15 s after subsequent material loss. Script rounds the settled change to about 33 minutes."
+      ]
+    ],
+    "shots": [
+      "External view of DART approaching the surface. The spacecraft disappears at contact. A plume grows from the impact site.",
+      "Isolate the turning rock in a targeting reticle. Ask how to measure the change.",
+      "Reveal the pair against a sparse star field. Date and a clear note that neither threatened Earth.",
+      "Change from the full system to a navigation view as the small moonlet separates. Lock onto the smaller target.",
+      "Approach the surface. Cut to an external reconstruction at contact. Model an expanding debris cone. No audible explosion in vacuum.",
+      "Match the disappearing camera signal to a ground telescope. Dome motor and relay clicks.",
+      "Animate the two silhouettes crossing, with linked dips on a light curve. Label this as a schematic, without synthetic data points masquerading as measurements.",
+      "One complete orbit traces the baseline period. Keep the larger body at the focus.",
+      "Keep the same moving pair in frame. Change the caption from the baseline period to the minimum change.",
+      "Revisit contact in slow explanatory motion. Draw ejecta and recoil in opposing directions.",
+      "Distinguish the immediate and settled orbit. Use about 33 minutes for the latter. End on the cover."
+    ],
+    "script": "NASA spent ten months flying a spacecraft straight into an asteroid. Hitting it was the easy part to check.\n\nHow do you prove you actually moved it, when the camera you sent just smashed into a rock?\n\nOn September twenty-sixth, twenty twenty-two, a spacecraft called DART was approaching two asteroids. Neither threatened Earth.\n\nThe smaller one, Dimorphos, was circling the bigger one. DART had to pick out the little one and steer itself into it.\n\nIn the final seconds, its camera sent back close-ups of the surface. Then came the impact, at about fourteen thousand miles an hour.\n\nBack on Earth, astronomers watched for a tiny dip in sunlight.\n\nEvery time one asteroid blocked the other, the pair got a little dimmer. Time those dips, and you can measure the length of a lap.\n\nBefore the crash, one lap took eleven hours and fifty-five minutes.\n\nNASA needed to change that by just seventy-three seconds.\n\nRock blasted off the surface, and the recoil gave the asteroid an extra push.\n\nAs more rock escaped over the next few weeks, the orbit changed again. One lap ended up about thirty-three minutes shorter.",
+    "words": 189
+  },
+  {
+    "name": "Endurance",
+    "slug": "endurance",
+    "title": "The Secret Under the Name of Shackleton’s Lost Ship",
+    "caption": "All 28 men aboard Endurance survived. Their ship lay three kilometres down for over a century. When searchers filmed the stern, the star beneath its name told an older story. Animated reconstruction based on the Endurance22 expedition and BBC reporting. #Endurance #Shipwreck #Antarctica #Shorts",
+    "keywords": "Endurance shipwreck, Shackleton expedition, Antarctica, Weddell Sea, Endurance22, Polaris, Elephant Island, survival story",
+    "sources": [
+      [
+        "Endurance22 expedition",
+        "endur",
+        "First three paragraphs, the wheel and stern captions, the account by the director of exploration and the expedition history. Position about four miles south, depth 3,008 m, captain’s notes, 28 aboard, ice camps, Elephant Island, six in an open boat to South Georgia and rescue."
+      ],
+      [
+        "BBC report from the expedition",
+        "bbc",
+        "“Where was the ship found?” and “What could the subs see?” confirm depth, search over two weeks, fallen masts, stern lettering and the five-pointed star linked to the first name Polaris."
+      ],
+      [
+        "Historical cross-check",
+        "shipwiki",
+        "The launch and purchase sections give the original naming in 1912 and subsequent renaming. Secondary check only, with the director’s direct account in the BBC as the basis for the reveal."
+      ]
+    ],
+    "shots": [
+      "Open close on the star. Let an underwater searchlight move over the wood. Show the depth and the Weddell Sea.",
+      "Cut to the ship under sail and ice beneath the bow. Establish the attempted crossing in 1915.",
+      "Follow the drifting trapped ship and cut into the cracked timber at the waterline.",
+      "With a wide view of the tiny camp, allow loose snow and two drifting ice edges to reveal the motion. Cloth and wind.",
+      "Follow three lifeboats through rough water. Reveal the uninhabited Elephant Island shore.",
+      "Six small figures ride the swell in the James Caird. Identify the distance to South Georgia while the boat pitches and spray follows the hull.",
+      "Trace the mountain traverse. Three distant, anonymous climbers cross a ridge. Reveal the station below. No invented dialogue or dramatic slips.",
+      "Account for the 28 men aboard Endurance. Keep the separate Ross Sea party outside this claim. Pull the wind down.",
+      "Bridge 1915 to 2022 underwater. Narrow the sound field as particles pass the lens.",
+      "Follow the underwater search vehicle and its light beam over the seabed. The vehicle design is illustrative.",
+      "Show the approximate offset, the wheel, collapsed spars and the hull resting on the keel. Let particles enter the moving beam.",
+      "Glide over the lettering and descend to the star. Echo the opening framing as the pump fades.",
+      "Reveal Polaris in a graphic above the five-pointed emblem. Keep the historical name separate from the wreck. End on the original cover."
+    ],
+    "script": "Three kilometres down, a camera found a star on the back of a ship. And that star belonged to a different name.\n\nIn nineteen fifteen, Ernest Shackleton was trying to cross Antarctica. His ship, Endurance, never even reached land.\n\nPack ice trapped her in the Weddell Sea. For months, she drifted with the ice. Then the pressure crushed her hull.\n\nAll twenty-eight men got out. But the ground they camped on was drifting, too.\n\nThey took the lifeboats to Elephant Island. Solid ground at last. And nobody there to rescue them.\n\nSo Shackleton and five others climbed back into one small boat. They crossed eight hundred miles of open ocean to South Georgia.\n\nEven then, the whaling station was on the other side of the mountains. Shackleton and two others crossed on foot to reach it.\n\nEventually, all twenty-eight men from Endurance were safe.\n\nFinding the ship took over a century.\n\nIn twenty twenty-two, underwater vehicles searched for more than two weeks, guided by the captain's records.\n\nAbout four miles south of the recorded position, they found the ship. Even the wheel was still there. The masts were down, but the hull stood upright.\n\nAcross the stern, you could still read Endurance. And underneath, that five-pointed star.\n\nIt was the North Star. Before Shackleton bought her, the ship was called Polaris.",
+    "words": 221
+  }
+]
