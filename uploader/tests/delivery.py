@@ -15,3 +15,21 @@ with tempfile.TemporaryDirectory() as work:
     except FileExistsError:pass
     else:raise AssertionError
     print('Delivery OK')
+for day,start in [('2027-01-01',9),('2027-03-28',8),('2027-07-01',8),('2027-10-31',9)]:
+    with tempfile.TemporaryDirectory() as work:
+        place=Path(work)/(day+' 001523')
+        d.start(place)
+        jobs=[]
+        for i in [1,2,3]:
+            for ext in ('.jpg','.mp4'):(place/(str(i)+ext)).write_bytes(b'demo')
+            jobs.append(dict(name=str(i),title='Clip '+str(i),state='Bereit',channel='UC'+'A'*22,route='Direct',slot=i,caption='Test',tags='Test'))
+        d.prepare(place,jobs)
+        plan=d.json.loads((place/'Plan.json').read_text())
+        assert [p['at'] for p in plan]==[f'{day}T{h:02d}:00:00Z' for h in (start,start+3,start+6)]
+        print(day, [p['at'][11:16] for p in plan], 'UTC')
+        other=Path(work)/(day+' 001524')
+        d.start(other)
+        for ext in ('.jpg','.mp4'):(other/('1'+ext)).write_bytes(b'demo')
+        try:d.prepare(other,[dict(jobs[0],at=f'{day}T19:00:00Z')])
+        except ValueError:pass
+        else:raise AssertionError

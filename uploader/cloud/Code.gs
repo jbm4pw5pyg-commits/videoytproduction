@@ -38,17 +38,33 @@ function ctx_(){
   const sh=ss.getSheetByName(TAB);requireOK(sh && sh.getRange('B5').getValue()==='Produktion','Tabelle prüfen');
   return {ss,sh,root};
 }
+function notice_(mode){
+  const sh=SpreadsheetApp.getActiveSpreadsheet().getSheetByName(TAB);
+  sh.getRange('B3').setValue('Täglich 10:00 · 13:00 · 16:00 Uhr (Berlin)    |    '+mode+'    |    Erst „Geplant“ mit Video-ID bestätigt den Termin.');
+}
 function stop(){
   for(const t of ScriptApp.getProjectTriggers())if(t.getHandlerFunction()==='tick') ScriptApp.deleteTrigger(t);
   PROP().deleteProperty('running');manual();
 }
-function manual(){PROP().deleteProperty('directAfter')}
+function manual(){
+  PROP().deleteProperty('directAfter');
+  notice_('Direktannahme aus');
+}
+function enable_(){
+  PROP().setProperty('directAfter',String(Date.now()));
+  notice_('Direktannahme aktiv');
+}
+function setupDirekt(){
+  setup();
+  enable_();
+  SpreadsheetApp.getActiveSpreadsheet().toast('Neue freigegebene Shorts werden automatisch für 10, 13 und 16 Uhr Berliner Zeit eingeplant.');
+}
 function direct(){
   guard_();
   requireOK(PROP().getProperty('running')==='yes','Zuerst einrichten.');
   const ui=SpreadsheetApp.getUi();
-  if(ui.alert('Direktannahme','Nur neue, geprüfte Direktaufträge im privaten YouTube-Ordner automatisch auf dem geprüften Kanal veröffentlichen? Die normalen Buffer-Aufträge bleiben ausgeschlossen.',ui.ButtonSet.YES_NO)===ui.Button.YES){
-    PROP().setProperty('directAfter',String(Date.now()));
+  if(ui.alert('Direktannahme','Künftige freigegebene Shorts im privaten YouTube-Ordner automatisch um 10, 13 und 16 Uhr Berliner Zeit auf dem geprüften Kanal veröffentlichen?',ui.ButtonSet.YES_NO)===ui.Button.YES){
+    enable_();
   }
 }
 function setup(){
@@ -80,6 +96,14 @@ function plans_(f){
   }
   return items;
 }
+function directTime_(p,stamp){
+  requireOK(p.format==='Short' && p.channel===CHANNEL && p.route==='Direct' && p.state==='Bereit','Kein freigegebenes Short');
+  requireOK(/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:00(\.000)?Z$/.test(p.at||''),'Ungültige UTC-Zeit');
+  const date=new Date(p.at);
+  requireOK(Number.isFinite(+date) && Utilities.formatDate(date,TZ,'yyyy-MM-dd')===stamp.slice(0,10) &&
+    ['10:00','13:00','16:00'].includes(Utilities.formatDate(date,TZ,'HH:mm')),'Außerhalb der Berliner Termine');
+  return date;
+}
 function sync_(c,incremental=false){
   const known=new Set(rows_(c.sh).map(r=>r[0]));
   const after=Number(PROP().getProperty('directAfter'));
@@ -91,15 +115,16 @@ function sync_(c,incremental=false){
     for(const p of plans_(private_(f))){
       const key=f.getName()+'/'+p.name;
       if(known.has(key))continue;
-      c.sh.getRange(c.sh.getLastRow()+1,2,1,7).setValues([[key,p.format,'Manuell','',p.state==='Bereit'?'Bereit':'Nur Ablage','',p.title]]);
+      const idx=c.sh.getLastRow()+1;
+      if(idx>c.sh.getMaxRows())c.sh.insertRowsAfter(idx-1,100);
+      c.sh.getRange(idx,2,1,7).setValues([[key,p.format,'Manuell','',p.state==='Bereit'?'Bereit':'Nur Ablage','',p.title]]);
       known.add(key);
-      if(after && f.getDateCreated().getTime()>after && p.route==='Direct' && p.channel===CHANNEL &&
-         p.state==='Bereit' && /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:00(\.000)?Z$/.test(p.at||'')){
-        const idx=c.sh.getLastRow(),dt=new Date(p.at);
-        if(Number.isFinite(+dt)){
-          c.sh.getRange(idx,5).setValue(dt);
-          try{queue_(c,idx)}catch(e){c.sh.getRange(idx,6).setValue('Prüfen · Auftrag gesperrt')}
-        }
+      if(after && f.getDateCreated().getTime()>after && p.route==='Direct' && p.state==='Bereit'){
+        try{
+          c.sh.getRange(idx,5).setValue(directTime_(p,f.getName()));
+          SpreadsheetApp.flush();
+          queue_(c,idx);
+        }catch(e){c.sh.getRange(idx,6).setValue('Prüfen · Auftrag gesperrt')}
       }
     }
   }
@@ -135,8 +160,9 @@ function queue_(c,i){
     requireOK(r && !r[5] && r[2]==='Manuell' && ['Bereit','Pausiert'].includes(r[4]),'Bereits eingeplant, gesperrt oder nur Archiv.');
     const {p}=record_(c,r[0]);const at=parseBerlin_(r[3]);
     requireOK(p.state==='Bereit' && (!p.channel || p.channel===CHANNEL) && (!p.route || ['Direct','Manual'].includes(p.route)) && r[6]===p.title && r[1]===p.format && !PROP().getProperty(p.sha),'Keine Freigabe oder schon übertragen.');
+    if(p.route==='Direct')requireOK(+directTime_(p,r[0])===+at,'Abweichender Direkttermin');
     requireOK(at.getTime()>Date.now()+30*60000,'Mindestens 30 Minuten Vorlauf.');
-    requireOK(!rows.some((q,j)=>j!==i-6 && (q[0]===r[0] || q[6]===r[6] || (q[2]==='Aktiv' && +parseBerlin_(q[3])===+at))),'Titel oder Zeit doppelt.');
+    requireOK(!rows.some((q,j)=>j!==i-6 && (q[0]===r[0] || q[6]===r[6] || (['Aktiv','YouTube','Gesperrt'].includes(q[2]) && q[3] && +parseBerlin_(q[3])===+at))),'Titel oder Zeit doppelt.');
     PROP().setProperty('job.'+r[0],JSON.stringify({sha:p.sha,at:at.toISOString(),title:p.title,sig:signature_(p)}));
     c.sh.getRange(i,4,1,3).setValues([['Aktiv',at,'Wartet']]);
     c.sh.getRange(i,5).setNumberFormat('yyyy-mm-dd hh:mm');
@@ -188,8 +214,9 @@ function send_(p,folder){
     for(let i=0;i<f.size;i+=8388608){
       const end=Math.min(i+8388608,f.size)-1,n=end-i+1;
       const blob=fetch_(api+'drive/v3/files/'+f.id+'?alt=media',{headers:{Range:'bytes='+i+'-'+end}},[206,200]).getBlob();
-      requireOK(blob.getBytes().length===n && (offset+n===total || n%262144===0),'Unvollständiger Datenblock');
-      const resp=fetch_(loc,{method:'put',contentType:'video/mp4',payload:blob,headers:{'Content-Range':'bytes '+offset+'-'+(offset+n-1)+'/'+total}},offset+n===total?[200,201]:[308]);
+      const bytes=blob.getBytes();
+      requireOK(bytes.length===n && (offset+n===total || n%262144===0),'Unvollständiger Datenblock');
+      const resp=fetch_(loc,{method:'put',contentType:'video/mp4',payload:bytes,headers:{'Content-Range':'bytes '+offset+'-'+(offset+n-1)+'/'+total}},offset+n===total?[200,201]:[308]);
       offset+=n;
       if(offset===total)id=JSON.parse(resp.getContentText()).id;
       else requireOK((resp.getHeaders().Range||resp.getHeaders().range)==='bytes=0-'+(offset-1),'Übertragungsstand unklar');

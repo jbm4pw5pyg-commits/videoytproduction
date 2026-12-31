@@ -44,3 +44,36 @@ assert.equal(row[4],'Geplant');assert.equal(es.length,1)
 assert.equal(es[0].status.publishAt,dt.toISOString())
 assert.equal(es[0].status.privacyStatus,'private')
 console.log('Queue OK')
+ctx.Utilities={formatDate:(dt,tz,fmt)=>{
+  const parts=Object.fromEntries(new Intl.DateTimeFormat('sv-SE',{timeZone:tz,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(dt).map(o=>[o.type,o.value]))
+  return fmt==='yyyy-MM-dd'?parts.year+'-'+parts.month+'-'+parts.day:parts.hour+':'+parts.minute
+}}
+const directJob={...p,channel:'YOUR_CHANNEL_ID',route:'Direct'}
+for(const [date,h] of [['2027-01-01',9],['2027-03-28',8],['2027-07-01',8],['2027-10-31',9]]){
+  const job=k=>({...directJob,at:date+'T'+String(k).padStart(2,'0')+':00:00Z'})
+  for(const slot of [h,h+3,h+6])assert.equal(+ctx.directTime_(job(slot),date),Date.parse(job(slot).at))
+  for(const candidate of [job(h+1),{...job(h),channel:'another'},{...job(h),state:'Nur Ablage'},{...job(h),route:'Buffer'}])
+    assert.throws(()=>ctx.directTime_(candidate,date))
+  assert.throws(()=>ctx.directTime_(job(h),'2026-12-31'))
+}
+console.log('Berlin slots OK')
+// Pass a future private production through sync_ twice. One row per film, one time per slot.
+const stamp='2030-01-15 001500'
+const entries=[1,2,3].map((x,i)=>({...directJob,name:'Film'+x,title:'Story '+x,sha:String(x).repeat(64),at:'2030-01-15T'+String(9+3*i).padStart(2,'0')+':00:00Z'}))
+const f={getName:()=>stamp,getFilesByName:()=>({hasNext:()=>true}),getDateCreated:()=>new Date(2029,0,1)}
+db.clear();db.set('directAfter','1')
+rows.length=0
+Object.assign(c.sh,{getLastRow:()=>5+rows.length,getMaxRows:()=>1000})
+const range=c.sh.getRange.bind(c.sh)
+c.sh.getRange=(i,j)=>{if(!rows[i-6])rows[i-6]=[];return range(i,j)}
+c.root={getFolders:()=>{let any=true;return {hasNext:()=>any,next:()=>{any=false;return f}}}}
+ctx.private_=obj=>obj
+ctx.plans_=()=>entries
+ctx.record_=(_,key)=>({p:entries.find(e=>stamp+'/'+e.name===key),folder:f})
+ctx.sync_(c);ctx.sync_(c)
+assert.equal(rows.length,3)
+for(const [i,r] of rows.entries()){
+  assert.equal(r[4],'Wartet')
+  assert.equal(r[3].toISOString(),entries[i].at.replace('Z','.000Z'))
+}
+console.log('Idempotent three-job import OK')
