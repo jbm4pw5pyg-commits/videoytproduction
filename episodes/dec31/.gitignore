@@ -1,0 +1,7 @@
+.*
+!.gitignore
+*.wav
+*.m4a
+*.log
+*.mp4
+research/
