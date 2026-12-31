@@ -1,5 +1,5 @@
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict')
-const code=fs.readFileSync(__dirname+'/../cloud/Code.gs','utf8')
+const code=fs.readFileSync(process.argv[2]||__dirname+'/../cloud/Code.gs','utf8')
 const db=new Map(), es=[], p={name:'One',format:'Short',sha:'d'.repeat(64),state:'Bereit',title:'One',caption:'A',tags:'B'}
 const row=['2026-12-31 0100/One','Short','Manuell',new Date(Date.now()+7200000),'Bereit','','One']
 const rows=[row]
@@ -48,7 +48,7 @@ ctx.Utilities={formatDate:(dt,tz,fmt)=>{
   const parts=Object.fromEntries(new Intl.DateTimeFormat('sv-SE',{timeZone:tz,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(dt).map(o=>[o.type,o.value]))
   return fmt==='yyyy-MM-dd'?parts.year+'-'+parts.month+'-'+parts.day:parts.hour+':'+parts.minute
 }}
-const directJob={...p,channel:'YOUR_CHANNEL_ID',route:'Direct'}
+const directJob={...p,channel:code.match(/const CHANNEL = '([^']+)'/)[1],route:'Direct'}
 for(const [date,h] of [['2027-01-01',9],['2027-03-28',8],['2027-07-01',8],['2027-10-31',9]]){
   const job=k=>({...directJob,at:date+'T'+String(k).padStart(2,'0')+':00:00Z'})
   for(const slot of [h,h+3,h+6])assert.equal(+ctx.directTime_(job(slot),date),Date.parse(job(slot).at))
@@ -77,3 +77,59 @@ for(const [i,r] of rows.entries()){
   assert.equal(r[3].toISOString(),entries[i].at.replace('Z','.000Z'))
 }
 console.log('Idempotent three-job import OK')
+
+// Exercise the upload protocol as well, with no network access or real tokens.
+db.clear()
+const ids=['simulated01','simulated02','simulated03']
+const sizes=[8388608+29,750000,500000]
+let index, offset, sent
+vm.runInContext(code.slice(code.indexOf('function files_('),code.indexOf('function video_(')),ctx)
+f.getFilesByName=name=>{
+  if(name==='Paare.tsv')return {hasNext:()=>true}
+  assert.equal(name,entries[index].name+'.mp4')
+  let pending=true
+  return {hasNext:()=>pending,next:()=>{pending=false;return {getId:()=>entries[index].name}}}
+}
+ctx.fetch_=(url,req,codes)=>{
+  const reply=(status,data)=>{
+    assert.ok(codes.includes(status))
+    return {getContentText:()=>JSON.stringify(data),getHeaders:()=>data,getBlob:()=>({getBytes:()=>data})}
+  }
+  if(url.includes('?fields='))return reply(200,{size:sizes[index],version:'1',sha256Checksum:entries[index].sha})
+  if(req.method==='post'){
+    assert.equal(JSON.parse(req.payload).status.privacyStatus,'private')
+    offset=0
+    return reply(200,{Location:'https://www.googleapis.com/upload/youtube/v3/videos?mock'})
+  }
+  if(req.headers.Range){
+    const [a,b]=req.headers.Range.match(/\d+/g).map(Number)
+    assert.equal(a,offset)
+    return reply(206,{length:b-a+1})
+  }
+  assert.equal(req.method,'put')
+  const last=offset+req.payload.length-1
+  assert.equal(req.headers['Content-Range'],'bytes '+offset+'-'+last+'/'+sizes[index])
+  offset=last+1
+  if(offset<sizes[index])return reply(308,{Range:'bytes=0-'+last})
+  sent++
+  return reply(201,{id:ids[index]})
+}
+db.set('directAfter','1')
+rows.length=0
+for(const [i,e] of entries.entries())Object.assign(e,{size:sizes[i],parts:0})
+ctx.sync_(c)
+es.length=0;sent=0
+ctx.video_=id=>({snippet:{title:entries[ids.indexOf(id)].title},status:{uploadStatus:'processed',privacyStatus:'private',publishAt:es.find(e=>e.id===id)?.status.publishAt}})
+for(const [i,r] of rows.entries()){
+  index=i
+  ctx.process_(c,i+6,r,'test')
+  assert.equal(r[4],'Verarbeitung')
+  assert.equal(r[5],ids[i])
+  ctx.process_(c,i+6,r,'test')
+  assert.equal(r[4],'Geplant')
+  assert.equal(es[i].status.publishAt,Date.parse(entries[i].at)===+r[3]?r[3].toISOString():'bad time')
+}
+ctx.sync_(c)
+assert.equal(rows.length,3)
+assert.equal(sent,3)
+console.log('Three simulated uploads including HTTP 308 and schedule readback OK')

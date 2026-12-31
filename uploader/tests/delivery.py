@@ -2,6 +2,8 @@ import sys,tempfile,hashlib
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 import prepare as d
+from unittest.mock import patch
+from subprocess import CalledProcessError
 with tempfile.TemporaryDirectory() as work:
     place=Path(work)/'2027-01-01 001523'
     d.start(place)
@@ -21,9 +23,21 @@ for day,start in [('2027-01-01',9),('2027-03-28',8),('2027-07-01',8),('2027-10-3
         d.start(place)
         jobs=[]
         for i in [1,2,3]:
-            for ext in ('.jpg','.mp4'):(place/(str(i)+ext)).write_bytes(b'demo')
+            for ext in ('.jpg','.mp4'):(place/(str(i)+ext)).write_bytes(f'demo{i}'.encode())
             jobs.append(dict(name=str(i),title='Clip '+str(i),state='Bereit',channel='UC'+'A'*22,route='Direct',slot=i,caption='Test',tags='Test'))
-        d.prepare(place,jobs)
+        try:d.prepare(place,jobs)
+        except CalledProcessError:pass
+        else:raise AssertionError('Fake media reached the release marker')
+        assert not (place/'Paare.tsv').exists() and not (place/'Plan.json').exists()
+        with patch.object(d,'check',return_value={}) as mock:
+            for invalid in [dict(jobs[1],title='  CLIP 1 '),dict(jobs[1],title='=X'),dict(jobs[1],tags=','),dict(jobs[1],caption='<>')]:
+                try:d.prepare(place,[jobs[0],invalid])
+                except ValueError:pass
+                else:raise AssertionError
+                assert not (place/'Paare.tsv').exists()
+            mock.reset_mock()
+            d.prepare(place,jobs)
+            assert mock.call_count==3
         plan=d.json.loads((place/'Plan.json').read_text())
         assert [p['at'] for p in plan]==[f'{day}T{h:02d}:00:00Z' for h in (start,start+3,start+6)]
         print(day, [p['at'][11:16] for p in plan], 'UTC')

@@ -5,6 +5,10 @@ import argparse,hashlib,os,re,shutil,json
 from pathlib import Path
 from datetime import datetime,timezone
 from zoneinfo import ZoneInfo
+if __package__:
+    from .preflight import check
+else:
+    from preflight import check
 def publication_time(batch_name,slot):
     if slot not in (1,2,3):raise ValueError('Expected slot 1, 2 or 3')
     day=datetime.strptime(batch_name[:10],'%Y-%m-%d')
@@ -21,7 +25,7 @@ def start(folder):
 def prepare(folder,items,src=None):
     if (folder/'Paare.tsv').exists():raise FileExistsError('Closed batch')
     if (folder/'Start.txt').read_text()!='YT-DESK-1\n':raise ValueError('Missing start marker')
-    rows=[];plan=[];seen=set();slots=set()
+    rows=[];plan=[];seen=set();slots=set();titles=set();videos=set()
     for e in items:
         n=e['name']
         if not re.fullmatch('[A-Za-z0-9_][A-Za-z0-9_-]{0,35}',n) or n.lower() in seen:raise ValueError(n)
@@ -32,6 +36,13 @@ def prepare(folder,items,src=None):
             if slot in slots or e.get('at',scheduled)!=scheduled:raise ValueError('Duplicate or mismatched Berlin time')
             if e.get('format','Short')!='Short' or e.get('state')!='Bereit' or not re.fullmatch(r'UC[-_0-9A-Za-z]{22}',e.get('channel','')):raise ValueError('Direct jobs require a channel and a cleared Short')
             if not all(isinstance(e.get(k),str) and e[k].strip() for k in ('title','caption','tags')):raise ValueError('Missing upload metadata')
+            title=' '.join(e['title'].casefold().split())
+            tags=[v.strip() for v in e['tags'].split(',') if v.strip()]
+            if (title in titles or title[0] in '=+@-' or re.search('[<>]', e['title']+e['caption'])
+                or len(e['title'].encode('utf-16-le'))>200 or len(e['caption'].encode())>4900
+                or not tags or len(','.join(tags))+2*sum(' ' in t for t in tags)>500):
+                raise ValueError('Duplicate title or invalid upload metadata')
+            titles.add(title)
             slots.add(slot)
             e=dict(e,at=scheduled)
         for ext in ('.jpg','.mp4'):
@@ -41,6 +52,13 @@ def prepare(folder,items,src=None):
                 except OSError:shutil.copyfile(src/f.name,f)
             if not f.is_file() or f.stat().st_size==0 or (src and not f.samefile(src/f.name) and sha(f)!=sha(src/f.name)):raise ValueError(str(f))
         video=folder/(n+'.mp4');still=folder/(n+'.jpg')
+        h=sha(video);j=sha(still)
+        if e.get('route')=='Direct':
+            if h in videos:raise ValueError('Duplicate video in direct batch')
+            videos.add(h)
+            report=check(video,still)
+            print(json.dumps(report),flush=True)
+            if sha(video)!=h or sha(still)!=j:raise ValueError('Files changed during media check')
         size=video.stat().st_size
         parts=0;checks=[]
         if size>98*1024**2:
@@ -48,7 +66,6 @@ def prepare(folder,items,src=None):
                 while data:=stream.read(90*1024**2):
                     parts+=1;checks.append(hashlib.sha256(data).hexdigest())
                     (folder/f'{n}.mp4.{parts:03}').write_bytes(data)
-        h=sha(video);j=sha(still)
         rows.append(f'{n}\t{h}\t{j}\t{parts}\n')
         plan.append(dict(name=n,sha=h,jpg=j,size=size,parts=parts,checks=checks,format=e.get('format','Short'),title=e.get('title',''),caption=e.get('caption',''),tags=e.get('tags',''),state=e.get('state','Nur Ablage'),route=e.get('route','Manual'),at=e.get('at',''),channel=e.get('channel','')))
     if not rows:raise ValueError('Empty')
