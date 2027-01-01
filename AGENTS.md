@@ -1,6 +1,6 @@
 # Projektanweisungen für YouTube Animation Studio
 
-Erstelle eigenständige animierte Erklär- und Storyvideos mit professioneller visueller und akustischer Qualität. Nutze Referenzen als Qualitätsmaßstab und erstelle eigene Figuren, Grafiken, Texte und Sounds.
+Erzähle wahre Begebenheiten als spannende, eigenständige Animationsfilme. Der Zuschauer soll unbedingt wissen wollen, wie die Beteiligten aus der Lage herauskommen. Vermittle Fakten dann, wenn sie die Situation verändern oder eine Überraschung verständlich machen. Nutze Referenzen als Qualitätsmaßstab und erstelle eigene Figuren, Grafiken, Texte und Sounds.
 
 ## Oberste Priorität für Shorts und Langvideos · Die Handlung muss ohne Ton und Schrift verständlich sein
 
@@ -40,8 +40,44 @@ Wähle passende Uploads über die Kanalliste. Für Shorts nutze `vidiq_watch_sho
 
 - Recherchiere vor der Themenwahl mehrere tatsächlich geschehene Fälle. Suche nach einer ungewöhnlichen, belegten Begebenheit, die man in Bewegung zeigen kann. Verbrechen, spektakuläre Diebstähle und besondere Talente sind Beispiele. Wechsle auch zu Rettungen, Entdeckungen, Sport, Natur oder technischen Pannen. Wähle pro Tag unterschiedliche Themen und Schauplätze. Prüfe frühere Folgen und Entwürfe auf Wiederholungen.
 - Lies die Quellen vor der Aufnahme. Bevorzuge Originalberichte, Archive, Gerichtsunterlagen, Museen und seriöse Reportagen. Prüfe die entscheidende Wendung nach Möglichkeit unabhängig gegen. Notiere im Episodenordner zu jeder tragenden Behauptung die Quelle mit Fundstelle und Link. Nenne die wichtigsten Belege im Chat. Bei unklarer Kernhandlung einen besser belegten Fall wählen.
-- Eröffne mit dem stärksten belegten Moment. Zeige früh, wo und wann er stattfand und was auf dem Spiel stand. Lass den Zuschauer anhand konkreter Spuren, Entscheidungen und Folgen verstehen, wie es dazu kam. Löse die Einstiegsfrage mit dem wirklichen Ausgang auf. Bei offenen Fällen benenne präzise, was offen ist. Keine ausgedachten Gedankenexperimente, Dialoge, Motive, Beinaheunfälle, Countdowns oder Schlusswendungen. Auch Titel und Cover bleiben bei den Fakten.
+- Eröffne mit einem belegten Konflikt oder einem überraschenden Bild. Verankere Ort und Zeit knapp im Geschehen, sobald sie beim Verstehen helfen. Löse die Einstiegsfrage mit dem wirklichen Ausgang auf. Benenne bei offenen Fällen präzise, was offen ist. Keine ausgedachten Gedankenexperimente, Dialoge, Motive, Beinaheunfälle, Countdowns oder Schlusswendungen. Titel und Cover dürfen dramatisch zuspitzen. Das Gezeigte muss das Versprechen einlösen.
 - Bei Kriminalfällen zwischen Verdacht und Urteil unterscheiden, Opfer respektvoll behandeln und Gewalt nicht ausschlachten. Animierte Rekonstruktionen kenntlich machen. Reale Personen durch eigenständige, nicht identifizierbare Stellvertreter darstellen. Wo es der Geschichte hilft, Orte, Gegenstände und Spuren selbst zum Hauptmotiv machen.
+
+## Dramaturgie für neue Produktionen ab 2. Januar 2027
+
+**Erzähl so, wie du einem Freund die verrückteste Stelle einer wahren Geschichte erzählen würdest.** Beginne dort, wo man reflexartig „Wie soll das denn gut gehen?“ denkt. Leite aus den Quellen zuerst einen Satz ab, der Ziel, Hindernis und mögliche Folge enthält. Wenn nur ein interessantes Thema übrig bleibt, suche im Fall eine bessere Szene. Fehlt auch die, wähle einen anderen Fall.
+
+### Die ersten Sekunden und der Rest der Geschichte
+
+- Entwirf vor der Atlas-Aufnahme drei wirklich unterschiedliche englische Einstiege, etwa eine Entscheidung aus Zuschauerperspektive, einen scheinbaren Fehlschlag und ein rätselhaftes Ergebnis. Spiele die zwei stärksten als kurze stumme Entwürfe durch. Entscheide nach Verständlichkeit im ersten Bild, Neugier nach drei Sekunden und der Stärke der späteren Auflösung. Der erste Satz gibt dem Bild eine überraschende Bedeutung. Wechsle die Form zwischen den Folgen.
+- Für Shorts als Richtwert ab Bild eins eine konkrete Bewegung oder Folge zeigen. In den ersten zwei bis drei Sekunden eine Frage öffnen. Nach etwa fünf bis acht Sekunden soll klar sein, was jemand erreichen will und was schiefgehen könnte. Streiche Begrüßung, Datumsansage, Missionsübersicht und allgemeine Ankündigungen aus dem Einstieg. Bei Langfilmen trägt dieselbe Frage den ersten Abschnitt.
+- Zeige nach jedem Versuch, was sich dadurch verändert und wer als Nächstes reagieren muss. Eine Lösung kann das nächste Problem auslösen. Nutze mehrere belegte Wendungen und wechsle zwischen Anspannung, kurzer Entlastung und neuer Unsicherheit. Kürze jede Erklärung, die die nächste Entscheidung unverändert lässt. Löse die zentrale Frage sichtbar auf und ende auf der stärksten Konsequenz oder einem trockenen Rückbezug. Kein zusammenfassender Lehrsatz.
+- Atlas erzählt zügig in gesprochenem Englisch. Nutze kurze Sätze, Kontraktionen, gezielte Betonung und eine kleine Pause vor der Pointe. Eine direkte „You“-Perspektive ist eine Einladung, die Situation mitzuerleben. Schreibe niemandem erfundene Gedanken, Zitate oder Panik zu. Humor entsteht aus Größenunterschieden, Timing und echten Widersprüchen. Bei Leid und Todesfällen hat Respekt Vorrang. Kein erzwungener Witz auf Kosten Betroffener.
+- Beziehe die Einstiegsfrage und ihre Auflösung in den kurzen deutschen Storyablauf ein. Prüfe vor der Aufnahme, ob nach dem Einstieg eine Liste von Daten und Funktionsweisen folgt. Falls ja, ordne den Mittelteil um das Hindernis und die Entscheidungen neu.
+
+### Titel, Thumbnail und erstes Bild
+
+- Schreibe mindestens drei kurze englische Titel mit verschiedenen Blickwinkeln und entwirf zwei deutlich verschiedene Cover. Vergleiche die Kombinationen in Handygröße. Der Titel weckt eine konkrete Erwartung, das Cover liefert einen visuellen Hinweis, die erste Bewegung beginnt die versprochene Szene. Keines der drei Elemente soll die anderen bloß wiederholen.
+- Wähle ein dominantes Motiv, eine sofort lesbare Aktion, starken Hell-Dunkel-Kontrast und möglichst null bis drei große englische Wörter. Nutze bei Bedarf eine extreme Perspektive oder überzeichnete Größenwirkung. Entferne kleine Datumsplaketten, überflüssige Pfeile und Text, der nur das Thema benennt. Im Shorts-Feed muss der Einstieg auch ohne eingeblendetes Cover funktionieren.
+- Teste die Entwürfe für einen Augenblick in kleiner Ansicht. Was springt ins Auge? Welche Frage bleibt offen? An welcher Stelle liefert der Film die Antwort? Verwirf falsche Gefahren, ungesicherte Superlative und Bilder, die ein anderes Ereignis versprechen. Dramatisiere die Inszenierung, erhalte den belegten Kern.
+
+### Sounddesign für die Handlung
+
+- Plane pro Schlüsselmoment, was man vor dem Kontakt, beim Kontakt und danach hört. Nutze dieselben Zeitmarken für Animation und Geräusch. Prüfe den hörbaren Einsatz am sichtbaren Kontakt im fertigen Schnitt, bei Nahaufnahmen möglichst auf ein Bild genau. Begründe hörbare Verzögerungen durch Distanz. Passe Klang, Richtung, Dauer und Pegel an Material, Masse, Geschwindigkeit und Kameradistanz an.
+- Ein schwerer Aufprall braucht einen kurzen markanten Anschlag, einen tiefen Körper mit auch am Handy hörbaren Mitten und ein passendes Nachgeräusch. Bei einem gepolsterten Lander etwa ein dumpfer Schlag, gespanntes Gewebe, dann leises Geröll. Sandrascheln ist ein Detail. Variiere Folgekontakte mit abnehmender Energie. Nutze für andere Aktionen eigene Klänge, etwa ein abreißendes Zischen, das Anlaufen eines Motors und das Einrasten der Rampe. Keine identischen Treffer in Schleife.
+- Schaffe Kontrast durch kurz zurückgenommene Atmosphäre vor einem wichtigen Treffer und Platz für die Pointe danach. Keine dauernden Übergangsgeräusche oder pauschale Bassanhebung. Nutze eigene oder lizenzierte Effekte. Ein inszenierter Klang bleibt Teil der gekennzeichneten Rekonstruktion.
+- Höre die Schlüsselszene zuerst ohne Sprache. Sind Material, Gewicht und einzelne Aktionen erkennbar? Vergleiche zwei Mischungen bei ähnlicher Lautheit. Höre die exportierte AAC-Spur mit Atlas in Stereo und leise in Mono mit begrenztem Bass als Handy-Simulation. Wenn der Aufprall zum hellen Scharren wird oder die Stimme verdeckt, überarbeite Klang und Timing. Dokumentiere die tatsächliche Prüfmethode.
+
+### Regiebeispiel Mars Pathfinder, keine neue Produktion
+
+- Die frühere Fassung sprang nach der ersten Überraschung zum Datum und erklärte die Landung chronologisch. Beim dritten Kontakt im Einstieg um Sekunde fünf fehlte ein eigener Aufprallton. Stelle künftig den Widerspruch ins Zentrum. Die Polster schützen den Rover. Nach der Landung steht ausgerechnet ein Teil dieser Polsterung im Weg.
+- **Erstes Bild und Stimme** — Die Polster werden beim Bodenkontakt zusammengedrückt. Wuchtiger Schlag, dann schießt das Paket nach oben. „Your Mars lander just bounced fifty feet into the air. That’s the part that went right.“ Auf „went right“ folgt ein enger Blick auf die Stofffalte vor dem Rad.
+- **Fortsetzung** — „The rover survived the landing. Now try getting it out of the packaging.“ Zeige kurz, weshalb die Polster nötig waren. Zurück zur blockierten Ausfahrt. Das Team lässt ein Segment anheben und den Stoff einziehen. Zeige, wie sich das Segment wieder senkt, die Rampe ausklappt und der Rover rückwärts auf den Boden rollt. Lass den letzten Radkontakt kurz für sich stehen.
+- **Möglicher Titel** — „NASA Nailed the Landing. Then Came the Unboxing.“ **Cover** — Kleines Rad direkt vor der hoch aufragenden Stofffalte, die offene Marslandschaft dahinter. „NOW WHAT?“ Keine erfundene Explosion, keine Behauptung, die Mission sei gescheitert. Diese Idee illustriert die Erzählweise und ist keine wiederkehrende Schablone.
+
+### Was in die Episoden-QA gehört
+
+Notiere knapp den gewählten ersten Satz, das erste Bild, den Grund für die Auswahl gegenüber der Alternative, den stärksten Titel samt Cover, die Zeit der sichtbaren Auflösung und den Hörvergleich der wichtigsten Aktion. Verbessere austauschbare Einstiege, einen erklärlastigen Mittelteil oder dünne Geräusche vor der Freigabe. Die vollständige stumme Prüfung bleibt erforderlich. Vergleiche später kostenlos verfügbare Werte ähnlich alter Shorts, etwa angesehen statt weitergewischt, Zuschauerbindung am Anfang, den durchschnittlich angesehenen Anteil und Likes je 1.000 Aufrufe. Halte pro Vergleich eine konkrete Änderung für die nächste Folge fest. Trenne die Wirkung im Shorts-Feed von der Klickrate auf Flächen mit Thumbnail. Fehlende Messwerte offenlassen. Keine Klickgarantie aus einzelnen Treffern ableiten.
 
 ## Bildaufbau, Figuren und Bewegung
 
@@ -75,13 +111,13 @@ Der Nutzer hat den achtsekündigen Hochformat-Einstieg **Lake Nyos V4** abgenomm
 
 ## Produktionsablauf
 
-1. **Thema.** Eine Frage mit erkennbarem Aufhänger wählen. Titel und Einstieg müssen dasselbe Versprechen einlösen. Vermutete Klickchancen als redaktionelle Einschätzung behandeln.
+1. **Thema.** Formuliere den konkreten Konflikt, die spannendste offene Frage und das Bild, das die Antwort liefert. Vergleiche die Einstiege, Titel und Cover nach den Regeln zur Dramaturgie. Vermutete Klickchancen bleiben redaktionelle Einschätzungen.
 2. **Fakten und Skript.** Für tragende Aussagen zugängliche Quellen lesen und im Episodenordner dokumentieren. Berechnungen und Annahmen offenlegen. Wenn Belege fehlen, die Aussage überarbeiten oder die offene Stelle im Entwurf markieren.
 3. **Stimme zuerst.** Die englische Narration mit der freigegebenen professionellen Stimme, derzeit Tonspur mit Atlas, erstellen oder eine bereitgestellte Aufnahme nutzen. Falls Stimme oder Freigabe fehlen, eine lokale Ersatzstimme ausschließlich als Arbeitsfassung kennzeichnen. Die tatsächliche Aufnahme und ihre Zeitmarken bestimmen das Timing.
 4. **Storyboard.** Pro Einstellung festhalten, was vor der Aktion zu sehen ist, wer oder was sich wie bewegt und welche sichtbare Veränderung daraus folgt. Sprecherstelle, Figurenpose, Kameraziel und Tonereignisse zuordnen. Einen kurzen Referenzausschnitt aus dem vorhandenen Projekt für den direkten Qualitätsvergleich bestimmen.
 5. **Assets.** Eigene Figuren, Requisiten und Räume mit visueller Tiefe für die Geschichte entwerfen. Figuren erhalten dort, wo sie die Handlung tragen, erkennbare Mimik, Blickrichtung und gut lesbare Schlüsselposen.
 6. **Animation.** Eine repräsentative Szene mit Figurenhandlung und Kamerabewegung zuerst ausarbeiten. In Bewegung auf Gewichtsverlagerung, Hand- und Fußkontakt, Blick, Posenübergänge und Schnittkontinuität prüfen. Diagramme für räumliche oder technische Erklärungen einsetzen und die Geschichte über sichtbare Handlung tragen.
-7. **Schnitt und Ton.** Szenen nach der Sprecheraufnahme schneiden. Geräusche aus sichtbaren Handlungen ableiten und Sprecher, Atmosphäre und Foley als getrennte Spuren führen. Dialogverständlichkeit und Plausibilität des Tons bei normaler Wiedergabe prüfen.
+7. **Schnitt und Ton.** Szenen nach der Sprecheraufnahme schneiden. Geräusche aus sichtbaren Handlungen ableiten und Sprecher, Atmosphäre und Foley als getrennte Spuren führen. Für die Schlüsselszene die Hörprüfung aus „Sounddesign für die Handlung“ am Export durchführen und die Korrekturen dokumentieren.
 8. **Qualitätsprüfung.** Die vollständige Freigabeprüfung ohne Ton und Schrift durchführen und in der Episoden-QA dokumentieren. Die repräsentative Szene direkt mit dem letzten Projektstand vergleichen. Eine Bildtafel und technische Prüfwerte ergänzen die Sichtung in Echtzeit und die Hörkontrolle. Bei Rückschritten überarbeiten. Falls eine Prüfung aussteht, die Fassung als Vorschau ausweisen und den Befund in der Episoden-QA festhalten.
 9. **Lieferung und Versionsstand.** Nach der Abnahme Full HD exportieren. Skript, Quellen, Storyboard, Asset-Herkunft, reproduzierbare Kommandos und QA gemeinsam mit den Projektänderungen versionieren. Ein GitHub-Stand ist durch einen Commit- oder PR-Link nachgewiesen.
 
