@@ -1,0 +1,7 @@
+const vm=require('vm'),fs=require('fs'),assert=require('assert');
+const tables={},ch='UCEKnVkDV004YZQVyJYyV5og';
+let triggers=0;
+function sheet(){let a=[];return {getLastRow:()=>a.length,appendRow:r=>a.push(r),getDataRange:()=>({getValues:()=>a}),getRange:i=>({setValues:b=>b.forEach((v,k)=>a[i+k-1]=v)}),setFrozenRows(){}}}
+const ctx={ScriptApp:{getProjectTriggers:()=>triggers?[{getHandlerFunction:()=>'auswerten'}]:[],newTrigger:()=>({timeBased:()=>({everyHours:()=>({create:()=>triggers++})})})},Utilities:{formatDate:d=>d.toISOString().slice(0,10)},SpreadsheetApp:{openById:()=>({getSheetByName:n=>tables[n],insertSheet:n=>tables[n]=sheet()})},YouTube:{Channels:{list:()=>({items:[{id:ch,contentDetails:{relatedPlaylists:{uploads:'x'}}}]})},PlaylistItems:{list:()=>({items:[{contentDetails:{videoId:'a'}}]})},Videos:{list:()=>({items:[{id:'a',snippet:{title:'test',channelId:ch,publishedAt:new Date(Date.now()-25*3600000).toISOString()},status:{privacyStatus:'public'},contentDetails:{duration:'PT65S'},statistics:{viewCount:12,likeCount:1}}]})}},YouTubeAnalytics:{Reports:{query:q=>({rows:q.dimensions==='video'?[['a',12,34,52]]:[[.01,1],[.02,.9]]})}}};
+vm.runInNewContext(fs.readFileSync(__dirname+'/Analytics.gs','utf8')+';einrichten();einrichten()',ctx);
+assert.equal(triggers,1);assert.equal(tables.Messpunkte.getLastRow(),2);assert.equal(tables.Kanalwerte.getDataRange().getValues()[1][10],52);console.log('OK');
